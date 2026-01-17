@@ -2,606 +2,725 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="google-site-verification" content="ootDxYjotCW8uPE6pws7Np7mOCpHvtSzzq25vuBj3L8" />
-    <title>Thanush's Portfolio</title>
-	<link rel="icon" href="assets/img/projects/thanush_logo.png">
+    <title>Dr. Maheshwari C.V. | Environmental Engineering Pioneer</title>
+    <meta name="description" content="Dr. Maheshwari C.V. - CEO & Founder of Icon Group of Companies. Pioneer in Environmental Engineering, CETP, ETP, STP, and Waste Management Solutions.">
 
-	<meta property="og:title" content="Thanush's Portfolio">
-	<!-- <meta property="og:image" content="https://i.pinimg.com/564x/20/53/bb/2053bbfd4ed0f16d93cb03a31305cf39.jpg"> -->
-	<meta property="og:url" content="https://navassherif98.github.io/Portfolio/">
-	<meta property="og:description" content="Portfolio : Check it out !">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-	<!-- css plugin -->
-	<link rel="stylesheet" href="assets/css/bootstrap.min.css">
-	<link rel="stylesheet" href="assets/css/font-awesome.min.css">
-	<link rel="stylesheet" href="assets/css/magnific-popup.css">
-	<link rel="stylesheet" href="assets/css/flexslider.css">
-	<link rel="stylesheet" href="assets/css/aos.css">
-	
-
-    <!-- main css -->
-	<link rel="stylesheet" href="assets/css/style.css">
-	<link rel="stylesheet" href="assets/css/style-responsives.css">
-		
-	
-	
-
-    <!-- google fonts -->
-	<link href="https://fonts.googleapis.com/css?family=Hind:600|Lato:300,400" rel="stylesheet">
-
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-    <!-- // PRELOADER BEGIN -->
-	<!-- <div id="preloader">
-		<div id="status">
-			<div class="loader-revolve center">
-				<span></span>
-			</div>
-		</div>
-	</div> -->
-	<!-- // PRELOADER END -->
+    <!-- Particle Background -->
+    <canvas id="particles"></canvas>
 
-	<div class="svg hide" id="svg"></div>
+    <!-- Nature Animation Elements -->
+    <div class="leaves-container" id="leaves-container"></div>
 
-	
+    <div class="organic-blob blob-1"></div>
+    <div class="organic-blob blob-2"></div>
+    <div class="organic-blob blob-3"></div>
 
-    <!-- // NAVIGATION BEGIN -->
-	<div id="navigation">
-		<div class="container">
-			<div class="row">
-				<div class="col-sm-3">
-					<div class="logo">
-						<img src="assets/img/projects/thanush_logo.png" alt="" style="height: 35px; width: 35px; float: left; margin-top: -10px;">
-						<a href="#" style="padding-left: 50px;">Thanush BD </a>
-					</div>
-				</div>
+    <div class="earth-pulse"></div>
 
-				<div class="col-sm-9">
-					<div class="navigation-menu">
-						<div class="navbar">
-							<div class="navbar-header">
-								<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-									<span class="sr-only">Toggle navigation</span>
-									<span class="icon-bar"></span>
-									<span class="icon-bar"></span>
-									<span class="icon-bar"></span>
-								</button>
-							</div>
+    <div class="water-waves">
+        <div class="wave"></div>
+        <div class="wave"></div>
+        <div class="wave"></div>
+    </div>
 
-							<div class="navbar-collapse collapse">
-								<ul class="nav navbar-nav navbar-right">
-									<li><a class="active smoth-scroll" href="#home">Home</a></li>
-									<li><a class="smoth-scroll" href="#about">About</a></li>
-									<li><a class="smoth-scroll" href="#portfolio">Projects</a></li>
-									<li><a class="smoth-scroll" href="#contact">Contact</a></li>
-								</ul>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-	<!-- // NAVIGATION END -->
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                Dr. Maheshwari<span class="logo-dot">.</span>
+            </a>
 
-	
-    <!-- // HOME BEGIN -->
-	<div id="home" class="home-bg" style="background-image: url('assets/img/projects/bg4.jpg')" data-stellar-background-ratio="0.8">
-		<div class="overlay">
-			<div class="container">
-				<div class="row">
-					<div class="home-text">
-						<div class="profile-pic" data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300"
-						 data-aos-offset="0">
-							<img src="assets/img/blog/Thanush.png" />
-						</div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#companies" class="nav-link">Companies</a></li>
+                <li><a href="#expertise" class="nav-link">Expertise</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+            </ul>
 
-						<div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0">
-							<h1>Hi, I'm Thanush</h1>
-							<h3 id="text-rotator">
-								<div>Software Developer</div>
-								<div>Python Developer</div>
-								<div>Full stack Developer</div>
-								
-							</h3>
-						</div>
-					</div>
-					<a class="smoth-scroll" href="#about"><i class="fa fa-angle-down arrow"></i></a>
-				</div>
-			</div>
-		</div>
-	</div>
-	<!-- // HOME END -->
+            <button class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
 
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                        <path d="M2 17l10 5 10-5"/>
+                        <path d="M2 12l10 5 10-5"/>
+                    </svg>
+                </span>
+                CEO & Founder | Icon Group of Companies
+            </div>
 
-    <!-- // ABOUT BEGIN -->
-	<section id="about">
-		<div class="container">
-			<div class="row">
-				<div class="description col-md-6 col-sm-6 col-xs-12">
-					<h2>Hello, I am Thanush BD</h2>
-					<h4>Intern at <a style="color:Black;" href="https://lt-engineering.com/">L&T Precision Engineering & Systems</a></h4>
-					<p>Dedicated Software Developer with a solid foundation in computer science and hands on internship experience. Proficient in Python, Java, and familiar with various other programming languages, databases, and cloud platforms.
-					 Passionate about developing efficient so lutions and eager to contribute effectively to software development while continuously learning
-					Through this website, you will discover a collection of my projects and certifications that showcase my abilities and creative problem-solving approach.If you're seeking a Data Engineer who is passionate about delivering excellence, let's connect and collaborate on creating something remarkable together.
-					<!-- <button id="idaboutcollapse" class="btn btn-link collapsed " data-toggle="collapse" data-target="#aboutcollapse" aria-expanded="false" aria-controls="aboutcollapse">
-						show more
-					  </button>
-					<div id="aboutcollapse" class="collapse" aria-labelledby="headingThree" data-parent="#accordion"><p>
-					Through this website, you will discover a collection of my projects and certifications that showcase my abilities and creative problem-solving approach.If you're seeking a Data Engineer who is passionate about delivering excellence, let's connect and collaborate on creating something remarkable together.</div></p> -->
-				</p>
-					
+            <h1 class="hero-title">
+                <span class="greeting">Environmental Engineering Pioneer</span>
+                <span class="name">Dr. Maheshwari C.V.</span>
+            </h1>
 
-					<ul class="social-icons">
-						<li><a href="https://www.instagram.com/thanush04/"><i class="fa fa-instagram"></i></a></li>
-						<li><a href="https://github.com/Thanushdinesh/"><i class="fa fa-github"></i></a></li>
-						<li><a href="https://in.linkedin.com/in/thanush-bd-257991249"><i class="fa fa-linkedin"></i></a></li>
-						
-					</ul>
+            <p class="hero-subtitle">
+                <span class="static-text">Building sustainable solutions through </span>
+                <span class="dynamic-text" id="typed-text"></span>
+                <span class="cursor">|</span>
+            </p>
 
-					<p>
-						<a href="assets/Thanush_.pdf" class="btn btn-dark with-arrow smoth-scroll" download>My Resume
-							<i class="fa fa-download"></i>
-						</a>
-					</p>
-				</div>
+            <p class="hero-description">
+                Doctorate in Environmental Sciences with 25+ years of experience pioneering
+                innovative technologies in wastewater treatment, waste management, and
+                environmental consulting. Leading multiple companies dedicated to creating
+                a cleaner, greener future for India.
+            </p>
 
-				<div class="facts col-md-6 col-sm-6 col-xs-12">
-					<div class="row ">
-						<div class="col-md-4 col-sm-4 col-xs-12 text-center ">
-							<div class="count-item">
-								<div class="numscroller" data-slno='1' data-min='0' data-max='6' data-delay='3' data-increment="1">6</div>
-								<div class="count-name-intro">Project done</div>
-							</div>
-						</div>
-						<!-- <div id="badge" class="col-md-8 col-sm-8 col-xs-12 float-center" style="object-fit: cover;padding-left: 5px;">
-							<img src="assets/img/blog/Badges.jpg" style="height: 150px;" alt="">
-						</div> -->
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- // ABOUT END -->
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary btn-large">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                    Get in Touch
+                </a>
+                <a href="#companies" class="btn btn-secondary btn-large">
+                    View Companies
+                </a>
+            </div>
 
+            <!-- Hero Stats -->
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="25">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="200">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Plants Established</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="400">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Clients Served</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="6">0</span>
+                    <span class="stat-suffix"></span>
+                    <span class="stat-label">Companies Founded</span>
+                </div>
+            </div>
 
-	<!-- // SKILLS BEGIN -->
-	<section id="skills">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-12 text-center">
-					<h2>My Skills</h2>
-				</div>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
 
-				<div class="col-md-5 col-sm-6 col-xs-12">
-					<div class="progress-box">
-						<p>Python
-							<span class="color-heading pull-right">91%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="91"></div>
-						</div>
-					</div>
-				</div>
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">About</span>
+                <h2 class="section-title">Visionary Leader in Environmental Solutions</h2>
+                <p class="section-subtitle">Pioneering sustainable technologies for a cleaner tomorrow</p>
+            </div>
 
-				<div class="col-md-5 col-sm-6 col-xs-12 skills-right">
-					<div class="progress-box">
-						<p>MySQL
-							<span class="color-heading pull-right">88%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="88"></div>
-						</div>
-					</div>
-				</div>
-				
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-up">
+                    <p class="about-lead">
+                        Dr. Maheshwari C.V. is a distinguished environmental scientist and entrepreneur
+                        who has dedicated her career to developing innovative solutions for India's
+                        most pressing environmental challenges.
+                    </p>
+                    <p>
+                        With a Doctorate in Environmental Sciences, she has been at the forefront of
+                        environmental engineering for over two decades. Her passion lies in innovating
+                        new technologies in waste management, bridging the gap between environmental
+                        services demand and supply, and mentoring young talents to achieve their goals.
+                    </p>
+                    <p>
+                        She was the <strong>first to set up a decentralized underground Sewage Treatment
+                        Plant</strong> in Bangalore for Wipro Limited, a groundbreaking achievement that
+                        was widely recognized by media and technologists. This innovation has since been
+                        replicated in over 200 installations across India.
+                    </p>
 
-				<div class="col-md-5 col-sm-6 col-xs-12 skills-right">
-					<div class="progress-box">
-						<p>HTML5 / CSS
-							<span class="color-heading pull-right">79%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="79"></div>
-						</div>
-					</div>
-				</div>
+                    <div class="about-highlight">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                        <p>"All matters related to Environment are my passion. I believe in creating
+                        sustainable solutions that benefit both industry and nature."</p>
+                    </div>
+                </div>
 
-				<div class="col-md-5 col-sm-6 col-xs-12">
-					<div class="progress-box">
-						<p>Java
-							<span class="color-heading pull-right">75%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="75"></div>
-						</div>
-					</div>
-				</div>
+                <div class="about-details" data-aos="fade-up" data-aos-delay="100">
+                    <div class="detail-card">
+                        <div class="detail-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <span class="detail-label">Education</span>
+                            <span class="detail-value">Doctorate in Environmental Sciences</span>
+                        </div>
+                    </div>
 
-				<div class="col-md-5 col-sm-6 col-xs-12">
-					<div class="progress-box">
-						<p>Angular
-							<span class="color-heading pull-right">87%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="87"></div>
-						</div>
-					</div>
-				</div>
+                    <div class="detail-card">
+                        <div class="detail-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <span class="detail-label">Position</span>
+                            <span class="detail-value">CEO, Icon Group of Companies</span>
+                        </div>
+                    </div>
 
-				<div class="col-md-5 col-sm-6 col-xs-12 skills-right">
-					<div class="progress-box">
-						<p>Javascript
-							<span class="color-heading pull-right">60%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="40"></div>
-						</div>
-					</div>
-				</div>
+                    <div class="detail-card">
+                        <div class="detail-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <span class="detail-label">Location</span>
+                            <span class="detail-value">Bangalore, Karnataka</span>
+                        </div>
+                    </div>
 
-				<div class="col-md-5 col-sm-6 col-xs-12 skills-right">
-					<div class="progress-box">
-						<p>NodeJS
-							<span class="color-heading pull-right">60%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="60"></div>
-						</div>
-					</div>
-				</div>
+                    <div class="detail-card">
+                        <div class="detail-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="8" r="7"/>
+                                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <span class="detail-label">Recognition</span>
+                            <span class="detail-value">Indira Priyadarshini Award 2013</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-				<div class="col-md-5 col-sm-6 col-xs-12">
-					<div class="progress-box">
-						<p>PostgreSQL
-							<span class="color-heading pull-right">80%</span>
-						</p>
-						<div class="progress">
-							<div class="progress-bar bg-color-base" role="progressbar" data-width="69"></div>
-						</div>
-					</div>
-				</div>
+    <!-- Companies Section -->
+    <section id="companies" class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Companies</span>
+                <h2 class="section-title">Icon Group of Companies</h2>
+                <p class="section-subtitle">Leading environmental solutions across multiple verticals</p>
+            </div>
 
+            <div class="companies-grid">
+                <!-- Company 1: Ecologic Engineering -->
+                <div class="company-card featured" data-aos="fade-up">
+                    <div class="company-header">
+                        <div class="company-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <span class="company-role">CEO</span>
+                    </div>
+                    <h3 class="company-name">Ecologic Engineering Pvt. Ltd.</h3>
+                    <p class="company-desc">
+                        Leading company in industrial wastewater treatment including Zero Liquid Discharge (ZLD).
+                        Specialized in CETP design, engineering, installation, commissioning, and operation.
+                    </p>
+                    <ul class="company-highlights">
+                        <li>2.5 MLD CETP for textile effluent in KIADB, Karnataka</li>
+                        <li>Industrial wastewater treatment with ZLD technology</li>
+                        <li>Decentralized ETP solutions for industries & housing</li>
+                    </ul>
+                    <a href="https://www.ecologicengineering.co.in" target="_blank" class="company-link">
+                        Visit Website
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
 
-			</div>
-		</div>
-	</section>
-	<!-- // SKILLS END -->
+                <!-- Company 2: Nviro Elements -->
+                <div class="company-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="company-header">
+                        <div class="company-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <span class="company-role">CEO</span>
+                    </div>
+                    <h3 class="company-name">Nviro Elements Pvt. Ltd.</h3>
+                    <p class="company-desc">
+                        Pioneer in underground Sewage Treatment Plants. First to establish underground STP
+                        in Bangalore for Wipro Limited, setting a new benchmark in space-efficient treatment solutions.
+                    </p>
+                    <ul class="company-highlights">
+                        <li>200+ Sewage Treatment Plants established</li>
+                        <li>First underground STP in Bangalore</li>
+                        <li>Dual piping system for water reuse</li>
+                    </ul>
+                    <a href="https://www.nviroelements.com" target="_blank" class="company-link">
+                        Visit Website
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
 
+                <!-- Company 3: Clean Technologies -->
+                <div class="company-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="company-header">
+                        <div class="company-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                            </svg>
+                        </div>
+                        <span class="company-role">Managing Partner</span>
+                    </div>
+                    <h3 class="company-name">Clean Technologies</h3>
+                    <p class="company-desc">
+                        Established in 1996, specializing in Environmental Impact Assessment (EIA),
+                        consulting services, and maintaining a NABL-accredited laboratory.
+                    </p>
+                    <ul class="company-highlights">
+                        <li>250+ Environmental studies completed</li>
+                        <li>NABL, ISO 14001, ISO 9001 certified lab</li>
+                        <li>KSPCB recognized environmental laboratory</li>
+                    </ul>
+                    <a href="https://www.cleantechnologies.co.in" target="_blank" class="company-link">
+                        Visit Website
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
 
-	<!-- // PORTFOLIO BEGIN -->
+                <!-- Company 4: Green & Clean Solutions -->
+                <div class="company-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="company-header">
+                        <div class="company-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                                <line x1="12" y1="22.08" x2="12" y2="12"/>
+                            </svg>
+                        </div>
+                        <span class="company-role">COO</span>
+                    </div>
+                    <h3 class="company-name">Green & Clean Solutions Pvt. Ltd.</h3>
+                    <p class="company-desc">
+                        India's waste recycling specialist with cutting-edge German technology for
+                        eco-friendly Municipal Solid Waste management and Waste-to-Energy solutions.
+                    </p>
+                    <ul class="company-highlights">
+                        <li>30 TPD Waste-to-Energy plant (German Tech)</li>
+                        <li>400 TPD Compost plant with 700 trucks fleet</li>
+                        <li>Biomethanation-based energy recovery</li>
+                    </ul>
+                    <a href="https://www.greenandclean.co.in" target="_blank" class="company-link">
+                        Visit Website
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
 
-	<section id="portfolio">
-		<div class="container">
-			<div class="row">
-				<div data-aos="fade-up">
-					<div class="col-md-12 text-center">
-						<h2>Projects</h2>
-					</div>
+                <!-- Company 5: O2 Spaces -->
+                <div class="company-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="company-header">
+                        <div class="company-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                                <polyline points="9 22 9 12 15 12 15 22"/>
+                            </svg>
+                        </div>
+                        <span class="company-role">Managing Director</span>
+                    </div>
+                    <h3 class="company-name">O2 Spaces</h3>
+                    <p class="company-desc">
+                        Premium real estate development company focused on eco-friendly luxury villas
+                        with innovative designs including vehicle-free ground floors with walkways and waterways.
+                    </p>
+                    <ul class="company-highlights">
+                        <li>Signature villas of 6000 SFT each</li>
+                        <li>Luxury resort-style living concept</li>
+                        <li>Eco-friendly sustainable development</li>
+                    </ul>
+                    <a href="https://www.o2spaces.com" target="_blank" class="company-link">
+                        Visit Website
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
 
-					<div class="col-md-12 col-sm-12 col-xs-12">
-						<div class="filter-btn col-md-12 text-center">
-							<div class="filter active" data-filter="all">All</div>
-							<div class="filter" data-filter=".website">Website</div>
-							<div class="filter" data-filter=".app">App</div>
-							<!-- <div class="filter lst-cld" data-filter=".deeplearning">AI / Machine Learning</div> -->
-						</div>
+                <!-- Company 6: Additional Roles -->
+                <div class="company-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="company-header">
+                        <div class="company-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <line x1="2" y1="12" x2="22" y2="12"/>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            </svg>
+                        </div>
+                        <span class="company-role">Director</span>
+                    </div>
+                    <h3 class="company-name">Other Directorships</h3>
+                    <p class="company-desc">
+                        Serving on boards of prestigious organizations, contributing expertise in
+                        environmental management and sustainable development.
+                    </p>
+                    <ul class="company-highlights">
+                        <li>Independent Director - Vishaka Pharmacity Ltd. (3250 acres)</li>
+                        <li>Director - Rosette Agrotech Ltd. (Floriculture)</li>
+                        <li>Environmental collaboration with IISc</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
 
-						<div id="port-image" class="container">
-							<div class="card app grid mix">
-								<div class="card-header">
-								  <!-- <img src="assets/img/projects/Dash_4U Analysis.webp" alt="ballons" /> -->
-								</div>
-								<div class="card-body">
-								  <span class="tag tag-purple">App</span>
-								  <h3>
-									  Laser based Perimeter Fencing to avoid Human Elephant Conflict.
-								  </h3>
-								  <div>
-									  <a href="https://github.com/Thanushdinesh/Laser-Based-perimeter-fencing" class="btn btn-success">View on Github</a>
-								  </div>
-								  
-							  
-								  <div class="user">
-								  </div>
-								</div>
-							  </div>
-							<div class="card deeplearning grid mix">
-							  <div class="card-header">
-								<!-- <img src="assets/img/projects/Recipe_Generation_From_Food_Images.webp" alt="rover" /> -->
-							  </div>
-							  <div class="card-body">
-								<span class="tag tag-teal">Machine Learning</span>
-								<h3>
-								 Smart Survelliance Systems for Construction sites
-								</h3>
-								<div>
-								<a href="https://github.com/navassherif98/Recipe-Generation-from-Food-Image" class="btn btn-success">View on Github</a>
-								</div>
-								<div class="user"> 
-								</div>
-							  </div>
-							</div>
-							
-							<div class="card website grid mix">
-							  <div class="card-header">
-								<!-- <img src="assets/img/projects/4U_Shop.webp" alt="city" /> -->
-							  </div>
-							  <div class="card-body">
-								<span class="tag tag-pink">Website</span>
-								<h3>
-									MODBUS-TCP-WebApp-for-Network-Sensors
-								</h3>
-								<div>
-									<!-- <a href="https://navassherif98.github.io/Website-4U_Mens_and_Sports/" class="btn btn-primary">Demo</a> -->
-									<a href="https://github.com/Thanushdinesh/MODBUS-TCP-WebApp-for-Network-Sensors" class="btn btn-success">View on Github(on going)</a>
-								</div>
-								<div class="user">
-								</div>
-							  </div>
-							</div>
-							<div id="space"></div>
-							<div class="card Website grid mix">
-								<div class="card-header">
-								  <!-- <img src="assets/img/projects/TKM_Complex.webp" alt="rover" /> -->
-								</div>
-								<div class="card-body">
-								  <span class="tag tag-pink">Webiste</span>
-								  <h3>
-								   Project Management System 
-								  </h3>
-								  <div>
-									<a href="https://github.com/Thanushdinesh/Project-Management-System" class="btn btn-success">View on Github</a>
-								  </div>
-								  <div class="user"> 
-								  </div>
-								</div>
-							  </div>
-							  <!-- <div class="card app grid mix">
-								<div class="card-header">
-								  <img src="assets/img/projects/Excel_POS.webp" alt="ballons" />
-								</div>
-								<div class="card-body">
-								  <span class="tag tag-purple">App</span>
-								  <h4>
-									Billing Software using Excel
-								  </h4>
-								  <div>
-									<a href="https://github.com/navassherif98/POS_Using_Excel" class="btn btn-success">View on Github</a>
-								  </div>
-								  <div class="user">
-								  </div>
-								</div>
-							  </div>
-							  <div class="card app grid mix">
-								<div class="card-header">
-								  <img src="assets/img/projects/Flask_Blog.webp" alt="city" />
-								</div>
-								<div class="card-body">
-								  <span class="tag tag-purple">App</span>
-								  <h4>
-									Flask : Blog Application
-								  </h4>
-								  <div>
-									<a href="https://flaskecblog.herokuapp.com/" class="btn btn-primary">Demo</a>
-									<a href="https://github.com/navassherif98/Flaskapp-EC_Blog" class="btn btn-success">View on Github</a>
-								  </div>
-								  <div class="user">
-								</div>
-							</div>
-						</div> -->
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- // PORTFOLIO END -->
+    <!-- Expertise Section -->
+    <section id="expertise" class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Expertise</span>
+                <h2 class="section-title">Core Competencies</h2>
+                <p class="section-subtitle">Comprehensive environmental engineering solutions</p>
+            </div>
 
-	<!-- // HIRE BEGIN -->
-	<section id="hire">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-9 col-sm-6 col-xs-12">
-					<h2>Hire Me</h2>
-					<p>
-						Graduation is not the end; it's the beginning for the success.<br>
-						and I am Ready for it !
-					</p>
-				</div>
+            <div class="expertise-grid">
+                <!-- CETP/ETP -->
+                <div class="expertise-card" data-aos="fade-up">
+                    <div class="expertise-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2v20M2 12h20"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <path d="M4.93 4.93l4.24 4.24M14.83 14.83l4.24 4.24M4.93 19.07l4.24-4.24M14.83 9.17l4.24-4.24"/>
+                        </svg>
+                    </div>
+                    <h3>CETP & ETP Solutions</h3>
+                    <p>Design, engineering, installation, commissioning and operation of Common Effluent Treatment Plants and Effluent Treatment Plants.</p>
+                    <ul class="expertise-list">
+                        <li>2.5 MLD CETP for heterogeneous effluent</li>
+                        <li>0.5 MLD CETP for Pharma effluent</li>
+                        <li>1.2 MLD CETP for chemical effluent</li>
+                        <li>Zero Liquid Discharge (ZLD) systems</li>
+                    </ul>
+                </div>
 
-				<div class="col-md-3 col-sm-6 col-xs-12">
-					<p>
-						<a href="#contact" class="btn btn-dark btn-lg smoth-scroll">Get in Touch</a>
-					</p>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- // HIRE END -->
+                <!-- STP -->
+                <div class="expertise-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="expertise-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+                        </svg>
+                    </div>
+                    <h3>Sewage Treatment Plants</h3>
+                    <p>Pioneer in underground and decentralized sewage treatment systems with dual piping for water reuse.</p>
+                    <ul class="expertise-list">
+                        <li>200+ STPs established across India</li>
+                        <li>First underground STP in Bangalore</li>
+                        <li>Hospital infectious waste treatment</li>
+                        <li>Dual piping system implementation</li>
+                    </ul>
+                </div>
 
-	<!-- // Certificates -->
+                <!-- Waste Management -->
+                <div class="expertise-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="expertise-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="4 17 10 11 4 5"/>
+                            <line x1="12" y1="19" x2="20" y2="19"/>
+                        </svg>
+                    </div>
+                    <h3>Waste-to-Energy</h3>
+                    <p>German technology-based biomethanation and waste-to-energy solutions for municipal solid waste.</p>
+                    <ul class="expertise-list">
+                        <li>400 TPD Compost plant operations</li>
+                        <li>Fleet management of 700+ trucks</li>
+                        <li>Enzyme-based organic waste systems</li>
+                        <li>Hamburg Water Cycle technology</li>
+                    </ul>
+                </div>
 
-	<!-- <section id="certificates">
-		<div class="container">
-			
-			<div style="text-align:center">
-				<h2>Certificates</h2>
-			</div>
-			
-			
-			
-			
-			<div class="row">
+                <!-- EIA & Consulting -->
+                <div class="expertise-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="expertise-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                            <polyline points="10 9 9 9 8 9"/>
+                        </svg>
+                    </div>
+                    <h3>Environmental Consulting</h3>
+                    <p>Comprehensive environmental impact assessments and management plans with NABL-accredited laboratory support.</p>
+                    <ul class="expertise-list">
+                        <li>Environmental Impact Assessment (EIA)</li>
+                        <li>Environmental Management Plans (EMP)</li>
+                        <li>Risk Analysis & Safety Audits</li>
+                        <li>Disaster Management Planning</li>
+                    </ul>
+                </div>
+            </div>
 
-				<div class="grid col-md-4 col-sm-6 col-xs-12">
-					
-					<a href="assets/img/certificates/IBM Data Science.webp" class="image-popup">
-					<img src="assets/img/certificates/IBM Data Science.webp" alt="Snow" style="width:90%" onclick="myFunction(this);"></a>
-				</div>
+            <!-- Services List -->
+            <div class="services-banner" data-aos="fade-up">
+                <h3>Specialized Services</h3>
+                <div class="services-tags">
+                    <span>Environmental Impact Assessment</span>
+                    <span>Environmental Management Plan</span>
+                    <span>Environmental Audit Statements</span>
+                    <span>Detailed Project Reports</span>
+                    <span>Pre-feasibility Reports</span>
+                    <span>Onsite Emergency Plan</span>
+                    <span>Offsite Emergency Plan</span>
+                    <span>Risk Analysis Study</span>
+                    <span>Disaster Management Plan</span>
+                    <span>Emergency Preparedness Plan</span>
+                    <span>Safety Audit</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
-				<div class="grid col-md-4 col-sm-6 col-xs-12">
-					<a href="assets/img/certificates/Coursera HTML,CSS JS for Web Developers.webp" class="image-popup">
-					<img src="assets/img/certificates/Coursera HTML,CSS JS for Web Developers.webp" alt="Nature" style="width:90%" onclick="myFunction(this);"></a>
-				</div>
+    <!-- Achievements Section -->
+    <section id="achievements" class="section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Recognition</span>
+                <h2 class="section-title">Awards & Achievements</h2>
+                <p class="section-subtitle">Recognized for pioneering contributions to environmental engineering</p>
+            </div>
 
-				<div class="grid col-md-4 col-sm-6 col-xs-12"><a href="assets/img/certificates/Coursera PYTHON DataStructure.webp" class="image-popup">
-					<img src="assets/img/certificates/Coursera PYTHON DataStructure.webp" alt="Lights" style="width:90%" onclick="myFunction(this);"></a>
-					</div>
+            <div class="achievements-grid">
+                <div class="achievement-card" data-aos="fade-up">
+                    <div class="achievement-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="8" r="7"/>
+                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                        </svg>
+                    </div>
+                    <h3>Indira Priyadarshini Award</h3>
+                    <p>Recognition for outstanding services, achievements and contributions - 2013</p>
+                </div>
 
-				<div class="grid col-md-4 col-sm-6 col-xs-12"><a href="assets/img/certificates/Udemy Python for DataScience and Machine Learning Bootcamp (UC-eeb367d1-eda5-47e7-817f-28c0ca6c242f).webp" class="image-popup">
-				<img src="assets/img/certificates/Udemy Python for DataScience and Machine Learning Bootcamp (UC-eeb367d1-eda5-47e7-817f-28c0ca6c242f).webp" alt="Mountains" style="width:90%" onclick="myFunction(this);"></a>
-				</div>
+                <div class="achievement-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="achievement-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/>
+                        </svg>
+                    </div>
+                    <h3>Best Women Entrepreneur</h3>
+                    <p>Awarded during International Women's Day - 2011, Bangalore</p>
+                </div>
 
-				<div class="grid col-md-4 col-sm-6 col-xs-12"><a href="assets/img/certificates/Azure-Data-Fundamentals.webp" class="image-popup">
-				<img src="assets/img/certificates/Azure-Data-Fundamentals.webp" alt="Lights" style="width:90%" onclick="myFunction(this);"></a>
-				</div>
-			
-				<div class="grid col-md-4 col-sm-6 col-xs-12"><a href="assets/img/certificates/C++ Programming Kerala State Rutronix.webp" class="image-popup">
-					<img src="assets/img/certificates/C++ Programming Kerala State Rutronix.webp" alt="Lights" style="width:90%" onclick="myFunction(this);"></a>
-					</div>
+                <div class="achievement-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="achievement-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 16v-4M12 8h.01"/>
+                        </svg>
+                    </div>
+                    <h3>ISO 14000 Lead Assessor</h3>
+                    <p>Certified Lead Assessor for Environmental Management Systems</p>
+                </div>
 
-				
-			</div>
-		
-		</div>
-	</section> -->
+                <div class="achievement-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="achievement-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3>Govt. Delegations to Germany</h3>
+                    <p>Technology identification missions for Waste Water Treatment (2008) & MSW Management (2013)</p>
+                </div>
+            </div>
 
+            <!-- Pioneer Achievements -->
+            <div class="pioneer-section" data-aos="fade-up">
+                <h3>Pioneering Firsts</h3>
+                <div class="pioneer-grid">
+                    <div class="pioneer-item">
+                        <span class="pioneer-number">1st</span>
+                        <p>Underground STP in Bangalore for Wipro Limited</p>
+                    </div>
+                    <div class="pioneer-item">
+                        <span class="pioneer-number">1st</span>
+                        <p>Enzyme-based Organic Waste Management for ITC Ltd</p>
+                    </div>
+                    <div class="pioneer-item">
+                        <span class="pioneer-number">1st</span>
+                        <p>Waste-to-Energy plant on German collaboration using Septage</p>
+                    </div>
+                </div>
+            </div>
 
-	<!-- // Certificates End-->
-	
-	<!-- // CONTACT BEGIN -->
-	<section id="contact">
-		<div class="container text-center">
-			<div class="row">
-				<div class="col-md-12 text-center">
-					<h2>Contact Me</h2>
-				</div>
+            <!-- Certifications -->
+            <div class="certifications-section" data-aos="fade-up">
+                <h3>Certifications & Accreditations</h3>
+                <div class="cert-grid">
+                    <div class="cert-item">
+                        <div class="cert-badge nabl">NABL</div>
+                        <div class="cert-info">
+                            <span class="cert-name">National Accreditation Board</span>
+                            <span class="cert-desc">ISO/IEC 17025:2005 - Chemical Testing</span>
+                        </div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-badge iso">ISO</div>
+                        <div class="cert-info">
+                            <span class="cert-name">ISO 14001:2004</span>
+                            <span class="cert-desc">Environmental Management System</span>
+                        </div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-badge iso">ISO</div>
+                        <div class="cert-info">
+                            <span class="cert-name">ISO 9001:2000</span>
+                            <span class="cert-desc">Quality Management System</span>
+                        </div>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-badge kspcb">KSPCB</div>
+                        <div class="cert-info">
+                            <span class="cert-name">KSPCB Recognition</span>
+                            <span class="cert-desc">Environmental Laboratory Certification</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-				<div class="address-icons col-md-8 col-md-offset-2">
-					<div class="col-md-4 col-sm-4">
-						<i class="fa fa-envelope fa-2x"></i>
-						<a href="mailto:thanushdinesh04@gmail.com">Email </a>
-						<p>thanushdinesh04@gmail.com</p>
-					</div>
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">Let's discuss how we can help with your environmental challenges</p>
+            </div>
 
-					<div class="col-md-4 col-sm-4">
-						<i class="fa fa-map-marker fa-2x"></i>
-						<p>H Colony Indiranagr
-							<br> Banglore,karnataka, India <br>Pin: 560038
-						</p>
-					</div>
+            <div class="contact-content" data-aos="fade-up">
+                <div class="contact-info">
+                    <a href="mailto:maheshwari@ecologicengineering.co.in" class="contact-card">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">maheshwari@ecologicengineering.co.in</span>
+                        </div>
+                    </a>
 
-					<div class="col-md-4 col-sm-4">
-						<i class="fa fa-phone fa-2x"></i>
-						<p>+91 9980993104</p>
-					</div>
-					<div class="clearfix"></div>
-				</div>
+                    <a href="tel:+919845117062" class="contact-card">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Phone</span>
+                            <span class="contact-value">+91 98451 17062</span>
+                        </div>
+                    </a>
 
-				<!-- <div class="col-md-8 col-md-offset-2">
-					<form id="contact-form" name="contact" action="https://formspree.io/f/xnqlvjrq" method="post">
-						<div class="row">
-							<div class="col-md-6 col-sm-6">
-								<div class="form-group">
-									<input type="text" name="name" id="name" class="form-control" placeholder="Name" required>
-									<p class="help-block text-danger"></p>
-								</div>
-							</div>
-							<div class="col-md-6 col-sm-6">
-								<div class="form-group">
-									<input type="email" name="email" id="email" class="form-control" placeholder="Email" required>
-									<p class="help-block text-danger"></p>
-								</div>
-							</div>
-						</div>
-						<div class="form-group">
-							<textarea name="message" id="message" class="form-control" rows="4" placeholder="Message..." required></textarea>
-							<p class="help-block text-danger"></p>
-						</div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Office Address</span>
+                            <span class="contact-value">Icon Group of Companies, #13, 3rd & 4th Floor, St. Johns Church Road, Bangalore - 560 005</span>
+                        </div>
+                    </div>
+                </div>
 
-						
-						<div class="col-md-12 col-xs-12">
-							<button id="submit" type="submit" name="submit" class="btn btn-dark">Send Message</button>
-						</div>
+                <!-- Company Websites -->
+                <div class="company-links">
+                    <h3>Visit Our Companies</h3>
+                    <div class="links-grid">
+                        <a href="https://www.ecologicengineering.co.in" target="_blank" class="web-link">ecologicengineering.co.in</a>
+                        <a href="https://www.nviroelements.com" target="_blank" class="web-link">nviroelements.com</a>
+                        <a href="https://www.cleantechnologies.co.in" target="_blank" class="web-link">cleantechnologies.co.in</a>
+                        <a href="https://www.greenandclean.co.in" target="_blank" class="web-link">greenandclean.co.in</a>
+                        <a href="https://www.o2spaces.com" target="_blank" class="web-link">o2spaces.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-						<p id="contact-form-status"></p>
-						
-					</form>
-				</div> -->
-				<div class="col-md-8 col-md-offset-2">
-					<form id="contact-form" name="contact" action="https://formspree.io/f/xldrkkgq" method="post">
-						<div class="row">
-							<div class="col-md-6 col-sm-6">
-								<div class="form-group">
-									<input type="text" name="name" id="name" class="form-control" placeholder="Name" required>
-									<p class="help-block text-danger"></p>
-								</div>
-							</div>
-							<div class="col-md-6 col-sm-6">
-								<div class="form-group">
-									<input type="email" name="email" id="email" class="form-control" placeholder="Email" required>
-									<p class="help-block text-danger"></p>
-								</div>
-							</div>
-						</div>
-						<div class="form-group">
-							<textarea name="message" id="message" class="form-control" rows="4" placeholder="Message..." required></textarea>
-							<p class="help-block text-danger"></p>
-						</div>
-						<div class="col-md-12 col-xs-12">
-							<button id="submit" type="submit" name="submit" class="btn btn-dark">Send Message</button>
-						</div>
-						<p id="contact-form-status"></p>
-					</form>
-				</div>
-				
-			</div>
-		</div>
-	</section>
-	<!-- // CONTACT END -->
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    Designed for <span class="highlight">Dr. Maheshwari C.V.</span> | Environmental Engineering Pioneer
+                </p>
+                <p class="footer-copyright">
+                    © 2025 Icon Group of Companies. All rights reserved.
+                </p>
+                <p class="footer-copyright">
+                    Designed & Built by Thanush BD
+                </p>
+            </div>
+        </div>
+    </footer>
 
-	<!-- // FOOTER BEGIN -->
-	<footer id="footer">
-		<div class="container">
-			<div class="col-md-12 text-center">
-				<ul class="social-icons-footer">
-					<li><a href="https://www.instagram.com/thanush04/"><i class="fa fa-instagram"></i></a></li>
-					<li><a href="https://github.com/Thanushdinesh"><i class="fa fa-github"></i></a></li>
-					<li><a href="https://in.linkedin.com/in/thanush-bd-257991249"><i class="fa fa-linkedin"></i></a></li>
-				</ul>
-				<p>Thanush BD </p>
-			</div>
-			
-		</div>
-	</footer>
-	<!-- // FOOTER END -->
-
-
-
-
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.7.13/lottie.min.js" integrity="sha512-srGxQe2w7s50+5/nNgEVKYtBm15zRylJwdjxYnGEZr3mmHFJKFjA/ImA2OKizVzoIDX8XISMHDI1+az9pnumbQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-    <!-- js plugin -->
-	<script src="assets/js/jquery.js"></script>
-	<script src="assets/js/bootstrap.min.js"></script>
-	<script src="assets/js/jquery.stellar.min.js"></script>
-	<script src="assets/js/text-rotate.js"></script>
-	<script src="assets/js/numscroller.js"></script>
-	<script src="assets/js/jquery.appear.js"></script>
-	<script src="assets/js/progress-bar.min.js"></script>
-	<script src="assets/js/jquery.mixitup.js"></script>
-	<script src="assets/js/jquery.magnific-popup.min.js"></script>
-	<script src="assets/js/magnific-popup-options.js"></script>
-	<script src="assets/js/jquery.flexslider-min.js"></script>
-	<script src="assets/js/aos.js"></script>
-	<script src="assets/js/jquery.form.js"></script>
-	<script src="assets/js/jquery.validate.min.js"></script>
-
-	<!-- main js -->
-	<script src="assets/js/main.js"></script>
-	
+    <!-- Scripts -->
+    <script src="script.js"></script>
 </body>
 </html>
